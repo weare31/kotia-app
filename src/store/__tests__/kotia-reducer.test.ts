@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { INITIAL_KOTIA_STATE } from "../../data/kutahya-seed.ts";
-import { computeRewardProgress, kotiaReducer, searchKotia } from "../kotia-reducer.ts";
+import { INITIAL_KOTIA_STATE } from "../../data/kutahya-seed";
+import { computeRewardProgress, kotiaReducer, searchKotia } from "../kotia-reducer";
 
 test("joining a meetup adds attendee and awards reward points", () => {
   const next = kotiaReducer(INITIAL_KOTIA_STATE, {

@@ -187,9 +187,9 @@ export const INITIAL_KOTIA_STATE: KotiaState = {
       rewardPoints: 25,
       photo: "hero-coffee-meetup",
       isFeatured: true,
-      isJoined: true,
+      isJoined: false,
       coordinates: { latitude: 39.4204, longitude: 29.9794 },
-      mapPos: { x: 46, y: 34 },
+      mapPos: { x: 34, y: 34 },
     },
     {
       id: "meetup-kale",
@@ -235,7 +235,7 @@ export const INITIAL_KOTIA_STATE: KotiaState = {
       photo: "place-konagim-cafe",
       isJoined: true,
       coordinates: { latitude: 39.4216, longitude: 29.9825 },
-      mapPos: { x: 56, y: 40 },
+      mapPos: { x: 64, y: 38 },
     },
     {
       id: "meetup-cini",
@@ -258,7 +258,7 @@ export const INITIAL_KOTIA_STATE: KotiaState = {
       photo: "card-cini-workshop",
       isJoined: false,
       coordinates: { latitude: 39.4241, longitude: 29.9852 },
-      mapPos: { x: 22, y: 51 },
+      mapPos: { x: 24, y: 50 },
     },
     {
       id: "meetup-frig",
@@ -459,7 +459,7 @@ export const INITIAL_KOTIA_STATE: KotiaState = {
       isSaved: false,
       upcomingMeetupId: "meetup-cini",
       coordinates: { latitude: 39.4241, longitude: 29.9852 },
-      mapPos: { x: 22, y: 51 },
+      mapPos: { x: 30, y: 61 },
     },
     {
       id: "place-aizanoi",
@@ -484,7 +484,7 @@ export const INITIAL_KOTIA_STATE: KotiaState = {
       isSaved: false,
       upcomingMeetupId: "meetup-kale",
       coordinates: { latitude: 39.2008, longitude: 29.6094 },
-      mapPos: { x: 74, y: 44 },
+      mapPos: { x: 74, y: 58 },
     },
     {
       id: "place-konagim",
@@ -508,7 +508,7 @@ export const INITIAL_KOTIA_STATE: KotiaState = {
       isSaved: true,
       upcomingMeetupId: "meetup-kahve",
       coordinates: { latitude: 39.4204, longitude: 29.9794 },
-      mapPos: { x: 46, y: 34 },
+      mapPos: { x: 54, y: 47 },
     },
     {
       id: "place-macar",
@@ -532,7 +532,7 @@ export const INITIAL_KOTIA_STATE: KotiaState = {
       isSaved: false,
       upcomingMeetupId: "meetup-analog-walk",
       coordinates: { latitude: 39.4192, longitude: 29.9768 },
-      mapPos: { x: 34, y: 42 },
+      mapPos: { x: 24, y: 43 },
     },
   ],
   perks: [

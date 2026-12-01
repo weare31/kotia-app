@@ -1,7 +1,7 @@
-import type { ImageSourcePropType } from "react-native";
+import type { ImageSource } from "expo-image";
 import type { ImageAssetKey } from "@/types/models";
 
-export const IMAGE_ASSETS: Record<ImageAssetKey, ImageSourcePropType> = {
+export const IMAGE_ASSETS: Record<ImageAssetKey, ImageSource | number> = {
   "avatar-ece": require("../../assets/images/avatar-ece.jpg"),
   "avatar-mert": require("../../assets/images/avatar-mert.jpg"),
   "avatar-idil": require("../../assets/images/avatar-idil.jpg"),
