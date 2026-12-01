@@ -1,0 +1,177 @@
+import type { TextStyle } from "react-native";
+import { colors } from "./colors";
+
+export const fonts = {
+  regular: "PlusJakartaSans_400Regular",
+  medium: "PlusJakartaSans_500Medium",
+  semiBold: "PlusJakartaSans_600SemiBold",
+  bold: "PlusJakartaSans_700Bold",
+  extraBold: "PlusJakartaSans_800ExtraBold",
+} as const;
+
+export const typography = {
+  logo: {
+    fontFamily: fonts.extraBold,
+    fontSize: 22,
+    lineHeight: 26,
+    letterSpacing: -0.77,
+    color: colors.textPrimary,
+  },
+  heroTitle: {
+    fontFamily: fonts.extraBold,
+    fontSize: 24,
+    lineHeight: 27,
+    letterSpacing: -0.72,
+    color: colors.textOnDark,
+  },
+  detailTitle: {
+    fontFamily: fonts.extraBold,
+    fontSize: 23,
+    lineHeight: 27,
+    letterSpacing: -0.65,
+    color: colors.textPrimary,
+  },
+  sectionTitle: {
+    fontFamily: fonts.extraBold,
+    fontSize: 20,
+    lineHeight: 24,
+    letterSpacing: -0.5,
+    color: colors.textPrimary,
+  },
+  screenHeader: {
+    fontFamily: fonts.extraBold,
+    fontSize: 17,
+    lineHeight: 21,
+    letterSpacing: -0.34,
+    color: colors.textPrimary,
+  },
+  subSectionTitle: {
+    fontFamily: fonts.extraBold,
+    fontSize: 14.5,
+    lineHeight: 19,
+    letterSpacing: -0.2,
+    color: colors.textPrimary,
+  },
+  cardTitle: {
+    fontFamily: fonts.extraBold,
+    fontSize: 14.5,
+    lineHeight: 18,
+    letterSpacing: -0.22,
+    color: colors.textOnDark,
+  },
+  itemTitle: {
+    fontFamily: fonts.extraBold,
+    fontSize: 13.5,
+    lineHeight: 17.5,
+    letterSpacing: -0.2,
+    color: colors.textPrimary,
+  },
+  button: {
+    fontFamily: fonts.extraBold,
+    fontSize: 13.5,
+    lineHeight: 17,
+    letterSpacing: -0.14,
+    color: colors.textPrimary,
+  },
+  buttonLg: {
+    fontFamily: fonts.extraBold,
+    fontSize: 14.5,
+    lineHeight: 18,
+    letterSpacing: -0.15,
+    color: colors.textPrimary,
+  },
+  eyebrow: {
+    fontFamily: fonts.extraBold,
+    fontSize: 11,
+    lineHeight: 14,
+    letterSpacing: 0.55,
+    color: colors.textOnDark,
+    fontVariant: ["tabular-nums"],
+  },
+  bodyBold: {
+    fontFamily: fonts.bold,
+    fontSize: 13,
+    lineHeight: 17,
+    letterSpacing: -0.13,
+    color: colors.textPrimary,
+  },
+  body: {
+    fontFamily: fonts.medium,
+    fontSize: 12.5,
+    lineHeight: 18,
+    color: colors.textSecondary,
+  },
+  avatarName: {
+    fontFamily: fonts.bold,
+    fontSize: 13,
+    lineHeight: 16,
+    letterSpacing: -0.13,
+    color: colors.textPrimary,
+  },
+  actionLink: {
+    fontFamily: fonts.semiBold,
+    fontSize: 12,
+    lineHeight: 15,
+    color: colors.textSecondary,
+  },
+  meta: {
+    fontFamily: fonts.medium,
+    fontSize: 11.5,
+    lineHeight: 15,
+    color: colors.textSecondary,
+  },
+  chip: {
+    fontFamily: fonts.semiBold,
+    fontSize: 12,
+    lineHeight: 15,
+    color: colors.textPrimary,
+  },
+  chipActive: {
+    fontFamily: fonts.bold,
+    fontSize: 12,
+    lineHeight: 15,
+    color: colors.textOnDark,
+  },
+  badge: {
+    fontFamily: fonts.extraBold,
+    fontSize: 10.5,
+    lineHeight: 13,
+    color: colors.textPrimary,
+  },
+  navActive: {
+    fontFamily: fonts.extraBold,
+    fontSize: 11,
+    lineHeight: 14,
+    color: colors.textPrimary,
+  },
+  navInactive: {
+    fontFamily: fonts.semiBold,
+    fontSize: 11,
+    lineHeight: 14,
+    color: colors.textPrimary,
+  },
+  rewardScore: {
+    fontFamily: fonts.extraBold,
+    fontSize: 27,
+    lineHeight: 30,
+    letterSpacing: -0.8,
+    color: colors.textPrimary,
+    fontVariant: ["tabular-nums"],
+  },
+  milestoneActive: {
+    fontFamily: fonts.extraBold,
+    fontSize: 11,
+    lineHeight: 14,
+    color: colors.textPrimary,
+    fontVariant: ["tabular-nums"],
+  },
+  milestoneMuted: {
+    fontFamily: fonts.medium,
+    fontSize: 11,
+    lineHeight: 14,
+    color: colors.textMuted,
+    fontVariant: ["tabular-nums"],
+  },
+} as const satisfies Record<string, TextStyle>;
+
+export type TypographyVariant = keyof typeof typography;
